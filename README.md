@@ -8,11 +8,12 @@ Die Geschichte beginnt nahe unserer Gegenwart in der fiktiven Flussstadt Lindena
 
 ## Lesen
 
-Beginne mit dem [Vorwort](00_foreword.md). Die Kapitel bilden eine fortlaufende Geschichte in drei Bänden:
+Beginne mit dem [Vorwort](chapters/00_foreword.md). Die Kapitel bilden eine fortlaufende Geschichte in drei Bänden. Du kannst sie hier als Markdown lesen oder als kostenlose PDFs herunterladen:
 
-- **Band I – Der Übergang** (Kapitel 1–10): [Einstieg – Der kurze Weg](chapters/01_the_short_way.md)
-- **Band II – Die wachsende Welt** (Kapitel 11–22): [Einstieg – Häuser haben einen Stoffwechsel](chapters/11_houses_have_a_metabolism.md)
-- **Band III – Der offene Horizont** (Kapitel 23–40): [Einstieg – Nach dem früheren Lärm](chapters/23_after_the_former_noise.md)
+- **Gesamtausgabe**: [PDF herunterladen](Cosmic_Symbiosis_Romantrilogie_Gesamtausgabe.pdf)
+- **Band I – Der Übergang** (Kapitel 1–10): [Markdown lesen](chapters/01_the_short_way.md) | [PDF herunterladen](Cosmic_Symbiosis_Band_I_Der_Uebergang.pdf)
+- **Band II – Die wachsende Welt** (Kapitel 11–22): [Markdown lesen](chapters/11_houses_have_a_metabolism.md) | [PDF herunterladen](Cosmic_Symbiosis_Band_II_Die_wachsende_Welt.pdf)
+- **Band III – Der offene Horizont** (Kapitel 23–40): [Markdown lesen](chapters/23_after_the_former_noise.md) | [PDF herunterladen](Cosmic_Symbiosis_Band_III_Der_offene_Horizont.pdf)
 
 
 ## Offenheit
