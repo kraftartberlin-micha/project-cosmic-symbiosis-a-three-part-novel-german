@@ -10,10 +10,10 @@ Die Geschichte beginnt nahe unserer Gegenwart in der fiktiven Flussstadt Lindena
 
 Die Kapitel bilden eine fortlaufende Geschichte in drei Bänden. Du kannst sie hier in verschieden Formaten lesen oder herunterladen:
 
-- **Gesamtausgabe**: [Markdown lesen](merged/Cosmic-Symbiosis-Roman_Gesamtmanuskript-v0.3.md) | [PDF herunterladen](Cosmic_Symbiosis_Romantrilogie_Gesamtausgabe.pdf) | [HTML lesen](Cosmic_Symbiosis_Romantrilogie_Gesamtausgabe.html) | [EPUB herunterladen](Cosmic_Symbiosis_Romantrilogie_Gesamtausgabe.epub)
-- **Band I – Der Übergang** (Kapitel 1–10): [Markdown lesen](merged/Cosmic-Symbiosis_Band-I_Der-Uebergang-v0.3.md) | [PDF herunterladen](Cosmic_Symbiosis_Band_I_Der_Uebergang.pdf)
-- **Band II – Die wachsende Welt** (Kapitel 11–22): [Markdown lesen](merged/Cosmic-Symbiosis_Band-II_Die-wachsende-Welt-v0.3.md) | [PDF herunterladen](Cosmic_Symbiosis_Band_II_Die_wachsende_Welt.pdf)
-- **Band III – Der offene Horizont** (Kapitel 23–40): [Markdown lesen](merged/Cosmic-Symbiosis_Band-III_Der-offene-Horizont-v0.3.md) | [PDF herunterladen](Cosmic_Symbiosis_Band_III_Der_offene_Horizont.pdf)
+- **Gesamtausgabe**: [Markdown lesen](merged/Cosmic-Symbiosis-Roman_Gesamtmanuskript-v0.3.md) | [PDF herunterladen](https://raw.githubusercontent.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/main/Cosmic_Symbiosis_Romantrilogie_Gesamtausgabe.pdf) | [HTML lesen](Cosmic_Symbiosis_Romantrilogie_Gesamtausgabe.html) | [EPUB herunterladen](https://raw.githubusercontent.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/main/Cosmic_Symbiosis_Romantrilogie_Gesamtausgabe.epub)
+- **Band I – Der Übergang** (Kapitel 1–10): [Markdown lesen](merged/Cosmic-Symbiosis_Band-I_Der-Uebergang-v0.3.md) | [PDF herunterladen](https://raw.githubusercontent.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/main/Cosmic_Symbiosis_Band_I_Der_Uebergang.pdf)
+- **Band II – Die wachsende Welt** (Kapitel 11–22): [Markdown lesen](merged/Cosmic-Symbiosis_Band-II_Die-wachsende-Welt-v0.3.md) | [PDF herunterladen](https://raw.githubusercontent.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/main/Cosmic_Symbiosis_Band_II_Die_wachsende_Welt.pdf)
+- **Band III – Der offene Horizont** (Kapitel 23–40): [Markdown lesen](merged/Cosmic-Symbiosis_Band-III_Der-offene-Horizont-v0.3.md) | [PDF herunterladen](https://raw.githubusercontent.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/main/Cosmic_Symbiosis_Band_III_Der_offene_Horizont.pdf)
 
 
 ## Offenheit
