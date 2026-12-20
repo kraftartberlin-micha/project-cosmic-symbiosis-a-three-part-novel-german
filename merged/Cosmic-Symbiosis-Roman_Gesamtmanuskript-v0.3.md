@@ -22081,7 +22081,7 @@ Lina zeigte auf den Namen.
 
 Michael Kraft.
 
-Zum Ursprung dieser Fassung gehörten auch die Gedanken von Annette Englhard und der Austausch mit einer künstlichen Intelligenz, die man damals unter dem Namen ChatGPT kannte. Sie hatten gemeinsam einen Denkraum eröffnet. Was einmal aus den darin entstandenen Sätzen werden konnte, hatte keiner der Beteiligten wissen können. Die späteren künstlichen Intelligenzen, mit denen Nuri zusammenarbeitete, waren nicht mit jenem System identisch. Aber auch ihnen waren die alten Texte zugänglich, und manche von ihnen konnten aus den Fragen etwas anderes machen, als die Menschen ihrer Zeit sich vorgestellt hatten.
+Zum Ursprung dieser Fassung gehörten auch die Gedanken von Die Waldgestalt und der Austausch mit einer künstlichen Intelligenz, die man damals unter dem Namen ChatGPT kannte. Sie hatten gemeinsam einen Denkraum eröffnet. Was einmal aus den darin entstandenen Sätzen werden konnte, hatte keiner der Beteiligten wissen können. Die späteren künstlichen Intelligenzen, mit denen Nuri zusammenarbeitete, waren nicht mit jenem System identisch. Aber auch ihnen waren die alten Texte zugänglich, und manche von ihnen konnten aus den Fragen etwas anderes machen, als die Menschen ihrer Zeit sich vorgestellt hatten.
 
 Lina mochte, dass man sie lesen und weiterverwenden konnte.
 
